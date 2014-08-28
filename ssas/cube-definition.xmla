@@ -1,0 +1,5 @@
+<!-- SSAS Cube: Fleet DW (SQL Server 2012) -->
+<Create xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ObjectDefinition><Database><ID>Fleet-Fuel-Analytics-Warehouse</ID><Name>Fleet DW</Name></Database></ObjectDefinition>
+</Create>
+<!-- Deploy via SSMS: Connect to Analysis Services > New Database > Use XMLA -->
